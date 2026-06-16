@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>OpenHouse Ventures — a studio building apps people keep</title>
+<meta name="description" content="OpenHouse Ventures is an independent holding company that builds and operates a small portfolio of consumer and operating-platform apps — Lyvo, OpenAisle and EatLike." />
+<link rel="canonical" href="https://openhouseventures.com/" />
+<meta name="theme-color" content="#F4EFE6" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="OpenHouse Ventures" />
+<meta property="og:title" content="OpenHouse Ventures — a studio building apps people keep" />
+<meta property="og:description" content="An independent holding company building and operating a small portfolio of apps — Lyvo, OpenAisle and EatLike." />
+<meta property="og:url" content="https://openhouseventures.com/" />
+<meta property="og:image" content="https://openhouseventures.com/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="OpenHouse Ventures" />
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="OpenHouse Ventures — a studio building apps people keep" />
+<meta name="twitter:description" content="An independent holding company building and operating a small portfolio of apps — Lyvo, OpenAisle and EatLike." />
+<meta name="twitter:image" content="https://openhouseventures.com/og.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 15 L16 6 L27 15' fill='none' stroke='%23A8824C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='8' y='15' width='16' height='11' fill='none' stroke='%231B1815' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<style>
+  :root{
+    --paper:#F4EFE6;
+    --paper-2:#FBF8F2;
+    --ink:#1B1815;
+    --ink-soft:rgba(27,24,21,.64);
+    --ink-faint:rgba(27,24,21,.40);
+    --line:rgba(27,24,21,.14);
+    --line-strong:rgba(27,24,21,.26);
+    --gold:#A8824C;
+    --gold-soft:rgba(168,130,76,.14);
+    --maxw:1140px;
+    --r:18px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Inter",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.55;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--ink);color:var(--paper-2);}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+  .serif{font-family:"Fraunces",Georgia,serif;}
+  .eyebrow{
+    font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold);display:inline-flex;align-items:center;gap:9px;
+  }
+  .eyebrow::before{content:"";width:22px;height:1.5px;background:var(--gold);display:inline-block;}
+
+  /* ---------- nav ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,239,230,.82);backdrop-filter:saturate(140%) blur(12px);
+    border-bottom:1px solid transparent;transition:border-color .3s;
+  }
+  nav.scrolled{border-bottom-color:var(--line);}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:70px;}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:600;letter-spacing:-.01em;}
+  .brand svg{display:block;}
+  .brand b{font-weight:600;}
+  .brand .vt{color:var(--ink-faint);font-weight:500;}
+  .nav-links{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:500;}
+  .nav-links a{color:var(--ink-soft);transition:color .2s;}
+  .nav-links a:hover{color:var(--ink);}
+  .nav-cta{
+    border:1px solid var(--line-strong);border-radius:100px;padding:9px 18px;
+    color:var(--ink)!important;transition:all .2s;
+  }
+  .nav-cta:hover{background:var(--ink);color:var(--paper-2)!important;border-color:var(--ink);}
+  @media(max-width:680px){.nav-links a:not(.nav-cta){display:none;}}
+
+  /* ---------- hero ---------- */
+  header{position:relative;padding:88px 0 76px;}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;}
+  h1{
+    font-family:"Fraunces",Georgia,serif;font-weight:430;
+    font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-.02em;
+    margin:22px 0 0;
+  }
+  h1 em{font-style:italic;color:var(--gold);}
+  .lead{font-size:clamp(16px,1.5vw,19px);color:var(--ink-soft);max-width:46ch;margin:26px 0 0;}
+  .hero-cta{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;
+    padding:14px 24px;border-radius:100px;transition:all .22s;cursor:pointer;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--ink);color:var(--paper-2);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(27,24,21,.5);}
+  .btn-ghost{border-color:var(--line-strong);color:var(--ink);}
+  .btn-ghost:hover{background:var(--gold-soft);border-color:var(--gold);}
+  .btn .arr{transition:transform .22s;}
+  .btn:hover .arr{transform:translateX(3px);}
+
+  /* hero house art */
+  .house-art{position:relative;aspect-ratio:1/1;width:100%;max-width:420px;margin-left:auto;}
+  .house-art svg{width:100%;height:100%;overflow:visible;}
+  .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease forwards;}
+  .draw.d2{animation-delay:.25s;}
+  .draw.d3{animation-delay:.5s;}
+  @keyframes draw{to{stroke-dashoffset:0;}}
+  .lit{transform-origin:center;animation:fadein 1s ease .9s both;}
+  @keyframes fadein{from{opacity:0;}to{opacity:1;}}
+  @media(prefers-reduced-motion:reduce){.draw,.lit{animation:none;stroke-dashoffset:0;opacity:1;}}
+
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:40px;}
+    .house-art{max-width:300px;margin:0 auto;}
+    header{padding:54px 0 50px;}
+  }
+
+  /* ---------- stat strip ---------- */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper-2);}
+  .strip-in{display:grid;grid-template-columns:repeat(4,1fr);gap:0;}
+  .stat{padding:30px 26px;border-right:1px solid var(--line);}
+  .stat:last-child{border-right:none;}
+  .stat .n{font-family:"Fraunces",Georgia,serif;font-size:38px;font-weight:480;letter-spacing:-.02em;line-height:1;}
+  .stat .l{font-size:12.5px;color:var(--ink-soft);margin-top:9px;letter-spacing:.02em;}
+  @media(max-width:680px){.strip-in{grid-template-columns:1fr 1fr;}.stat:nth-child(2n){border-right:none;}.stat:nth-child(-n+2){border-bottom:1px solid var(--line);}}
+
+  /* ---------- sections ---------- */
+  section{padding:90px 0;}
+  .sec-head{max-width:600px;margin-bottom:46px;}
+  .sec-head h2{font-family:"Fraunces",Georgia,serif;font-weight:440;font-size:clamp(28px,3.6vw,42px);letter-spacing:-.02em;line-height:1.08;margin:16px 0 0;}
+  .sec-head p{color:var(--ink-soft);font-size:16.5px;margin:16px 0 0;}
+
+  /* ---------- portfolio ---------- */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  @media(max-width:920px){.grid{grid-template-columns:1fr;max-width:480px;margin:0 auto;}}
+  .card{
+    --c:var(--gold);--cbg:var(--paper-2);--cink:var(--ink);
+    position:relative;background:var(--cbg);border:1px solid var(--line);border-radius:var(--r);
+    padding:26px;overflow:hidden;display:flex;flex-direction:column;min-height:340px;
+    transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 26px 50px -26px rgba(27,24,21,.42);border-color:var(--c);}
+  .card .glow{position:absolute;top:-40%;right:-30%;width:70%;height:70%;background:var(--c);opacity:.16;filter:blur(60px);border-radius:50%;pointer-events:none;transition:opacity .3s;}
+  .card:hover .glow{opacity:.28;}
+  .card-top{display:flex;align-items:center;justify-content:space-between;}
+  .logo-chip{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:var(--c);color:var(--cbg);font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:22px;
+  }
+  .badge{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:100px;border:1px solid var(--line-strong);color:var(--ink-soft);background:rgba(255,255,255,.4);}
+  .badge.live{color:#16804f;border-color:rgba(22,128,79,.3);background:rgba(22,179,100,.1);}
+  .card h3{font-family:"Fraunces",Georgia,serif;font-weight:520;font-size:27px;letter-spacing:-.01em;margin:26px 0 0;}
+  .card .tag{color:var(--c);font-weight:600;font-size:13.5px;margin-top:6px;}
+  .card p{color:var(--ink-soft);font-size:14.5px;margin:13px 0 0;}
+  .card .meta{margin-top:auto;padding-top:22px;display:flex;align-items:center;justify-content:space-between;font-size:13px;}
+  .card .where{color:var(--ink-faint);display:flex;align-items:center;gap:7px;}
+  .card .where::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c);}
+  .card .where.split{flex-direction:column;align-items:flex-start;gap:5px;line-height:1.3;}
+  .card .where.split::before{display:none;}
+  .live-mk{display:inline-flex;align-items:center;gap:7px;font-weight:600;}
+  .live-mk .dot{width:7px;height:7px;border-radius:50%;background:#16B364;box-shadow:0 0 0 0 rgba(22,179,100,.55);animation:pulse 2s infinite;}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,179,100,.5);}70%{box-shadow:0 0 0 7px rgba(22,179,100,0);}100%{box-shadow:0 0 0 0 rgba(22,179,100,0);}}
+  .load-mk{display:inline-flex;align-items:center;gap:7px;font-size:12px;}
+  .load-mk .dot{width:7px;height:7px;border-radius:50%;border:1.5px solid currentColor;border-top-color:transparent;animation:spin .9s linear infinite;opacity:.7;}
+  .load-mk .ell::after{content:"";animation:ell 1.6s steps(4,end) infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  @keyframes ell{0%{content:"";}25%{content:".";}50%{content:"..";}75%{content:"...";}}
+  @media(prefers-reduced-motion:reduce){.live-mk .dot,.load-mk .dot{animation:none;}.load-mk .ell::after{content:"…";animation:none;}}
+  .card .go{font-weight:600;color:var(--c);display:inline-flex;align-items:center;gap:6px;}
+  .card .go .arr{transition:transform .2s;}
+  .card:hover .go .arr{transform:translateX(3px);}
+
+  /* ---------- approach ---------- */
+  #approach{background:var(--ink);color:var(--paper);}
+  #approach .eyebrow{color:#D8B57E;}
+  #approach .eyebrow::before{background:#D8B57E;}
+  #approach .sec-head h2{color:var(--paper);}
+  #approach .sec-head p{color:rgba(244,239,230,.62);}
+  .principles{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(244,239,230,.14);border:1px solid rgba(244,239,230,.14);border-radius:var(--r);overflow:hidden;}
+  @media(max-width:760px){.principles{grid-template-columns:1fr;}}
+  .pr{background:var(--ink);padding:34px 32px;}
+  .pr .num{font-family:"Fraunces",Georgia,serif;font-style:italic;color:#D8B57E;font-size:17px;}
+  .pr h4{font-family:"Fraunces",Georgia,serif;font-weight:480;font-size:21px;margin:14px 0 0;letter-spacing:-.01em;}
+  .pr p{color:rgba(244,239,230,.62);font-size:14.5px;margin:11px 0 0;}
+
+  /* ---------- contact ---------- */
+  #contact{text-align:center;}
+  #contact .inner{max-width:660px;margin:0 auto;}
+  #contact h2{font-family:"Fraunces",Georgia,serif;font-weight:440;font-size:clamp(30px,4.6vw,52px);letter-spacing:-.02em;line-height:1.05;margin:18px 0 0;}
+  #contact p{color:var(--ink-soft);font-size:17px;margin:20px 0 32px;}
+  .mail{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:clamp(22px,3.4vw,32px);color:var(--gold);border-bottom:1.5px solid var(--gold-soft);padding-bottom:3px;transition:border-color .25s;}
+  .mail:hover{border-bottom-color:var(--gold);}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);padding:40px 0;}
+  .foot-in{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--ink-faint);}
+  .foot-links{display:flex;gap:22px;}
+  .foot-links a:hover{color:var(--ink);}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="OpenHouse Ventures home">
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M5 15 L16 6 L27 15" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="8" y="15" width="16" height="11" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/>
+      </svg>
+      <span><b>OpenHouse</b> <span class="vt">Ventures</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#approach">Approach</a>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+<header>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Independent holding company · est. 2025</span>
+      <h1 class="serif">We build the apps<br>people actually <em>open.</em></h1>
+      <p class="lead">OpenHouse Ventures designs, builds and operates a small portfolio of consumer and operating-platform apps — from property finance in Southern Africa to cross-cultural weddings. Owned for the long run, not flipped.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#portfolio">See the portfolio <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#approach">How we build</a>
+      </div>
+    </div>
+    <div class="house-art" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none">
+        <!-- roof -->
+        <path class="draw d3" pathLength="1" d="M30 96 L100 38 L170 96" stroke="var(--gold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- walls -->
+        <path class="draw" pathLength="1" d="M48 96 L48 168 L152 168 L152 96" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- door -->
+        <path class="draw d2" pathLength="1" d="M86 168 L86 124 L114 124 L114 168" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- lit windows = portfolio -->
+        <rect class="lit" x="60" y="110" width="16" height="16" rx="3" fill="#C9A96E"/>
+        <rect class="lit" x="124" y="110" width="16" height="16" rx="3" fill="#DE7A2C"/>
+        <circle class="lit" cx="100" cy="74" r="6" fill="#F0432B"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <div class="stat"><div class="n serif">3</div><div class="l">Apps in the portfolio</div></div>
+    <div class="stat"><div class="n serif">2</div><div class="l">Continents — Africa &amp; Europe</div></div>
+    <div class="stat"><div class="n serif">4</div><div class="l">Markets across Southern Africa</div></div>
+    <div class="stat"><div class="n serif">100%</div><div class="l">Independent &amp; founder-owned</div></div>
+  </div>
+</div>
+
+<section id="portfolio">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The portfolio</span>
+      <h2 class="serif">Three products, each built for a specific place and problem.</h2>
+      <p>We keep the house small on purpose. Every app owns its whole stack — design, code and the business around it — and carries its own identity.</p>
+    </div>
+
+    <div class="grid">
+
+      <!-- Lyvo -->
+      <a class="card" href="https://ly-vo.app" target="_blank" rel="noopener"
+         style="--c:#C9A96E;--cbg:#15140F;--cink:#F4EFE6;color:#F4EFE6;border-color:rgba(201,169,110,.28);">
+        <div class="glow"></div>
+        <div class="card-top">
+          <div class="logo-chip" style="background:#C9A96E;color:#15140F;">L</div>
+          <span class="badge live">Live in Namibia</span>
+        </div>
+        <h3 style="color:#F4EFE6;">Lyvo</h3>
+        <div class="tag" style="color:#C9A96E;">Property operating &amp; financing</div>
+        <p style="color:rgba(244,239,230,.66);">Landlords manage rentals, screen tenants and generate compliant leases — then unlock growth capital from real rent. Tenants apply once with a portable, verified profile.</p>
+        <div class="meta" style="align-items:flex-end;">
+          <span class="where split" style="color:rgba(244,239,230,.5);">
+            <span class="live-mk" style="color:#3FD08A;"><span class="dot"></span>Live in Namibia</span>
+            <span class="load-mk" style="color:rgba(244,239,230,.42);"><span class="dot"></span>Mozambique · Zambia · Botswana <span class="ell"></span></span>
+          </span>
+          <span class="go" style="color:#C9A96E;">Visit <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <!-- OpenAisle -->
+      <a class="card" href="https://openaisle.com" target="_blank" rel="noopener"
+         style="--c:#DE7A2C;--cbg:#FFFDF8;">
+        <div class="glow"></div>
+        <div class="card-top">
+          <div class="logo-chip" style="background:#DE7A2C;">A</div>
+          <span class="badge" style="color:#DE7A2C;border-color:rgba(222,122,44,.4);background:rgba(222,122,44,.1);">Coming soon</span>
+        </div>
+        <h3>OpenAisle</h3>
+        <div class="tag">Open your aisle</div>
+        <p>Couples offer a few seats at their wedding to curious, vetted guests from other cultures — and use the proceeds to offset the cost of the day. Waitlist couples are averaging $2,400 in seat revenue.</p>
+        <div class="meta">
+          <span class="where">For couples &amp; cultural guests</span>
+          <span class="go">Join waitlist <span class="arr">→</span></span>
+        </div>
+      </a>
+
+      <!-- EatLike -->
+      <a class="card" href="https://eatlike.app" target="_blank" rel="noopener"
+         style="--c:#F0432B;--cbg:#FFF7F0;">
+        <div class="glow"></div>
+        <div class="card-top">
+          <div class="logo-chip" style="background:#F0432B;">E</div>
+          <span class="badge" style="color:#F0432B;border-color:rgba(240,67,43,.36);background:rgba(240,67,43,.09);">In development</span>
+        </div>
+        <h3>EatLike</h3>
+        <div class="tag">Eat like the internet, anywhere</div>
+        <p>For any viral dish, EatLike answers “how do I eat a version of this near me?” — make it at home or find it nearby, ranked by a signature Taste Match Score.</p>
+        <div class="meta">
+          <span class="where">Global · launching soon</span>
+          <span class="go">Learn more <span class="arr">→</span></span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section id="approach">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">How we build</span>
+      <h2 class="serif">A studio, not a fund.</h2>
+      <p>We don’t place bets and walk away. We build products end-to-end and operate them ourselves — which keeps the bar high and the portfolio honest.</p>
+    </div>
+    <div class="principles">
+      <div class="pr">
+        <div class="num serif">01</div>
+        <h4>Own the whole stack</h4>
+        <p>Design, engineering, infrastructure and the business model all live under one roof. No hand-offs, no diffusion of responsibility.</p>
+      </div>
+      <div class="pr">
+        <div class="num serif">02</div>
+        <h4>Build for a specific place</h4>
+        <p>Software wins when it fits a real market. Lyvo is built for Southern African landlords; OpenAisle for couples opening their wedding across cultures. Specificity over scale-first.</p>
+      </div>
+      <div class="pr">
+        <div class="num serif">03</div>
+        <h4>Ship small, real things</h4>
+        <p>Working products in front of real users beat decks every time. We launch lean, listen hard, and let usage decide what comes next.</p>
+      </div>
+      <div class="pr">
+        <div class="num serif">04</div>
+        <h4>Operate for the long run</h4>
+        <p>We’re founder-owned and independent. The goal is durable products people keep coming back to — not a quick exit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap inner">
+    <span class="eyebrow" style="justify-content:center;">Get in touch</span>
+    <h2 class="serif">Building something, or want to talk shop?</h2>
+    <p>Partnerships, press, or just curious about what’s in the house — the door’s open.</p>
+    <a class="mail serif" href="mailto:hi@openhouseventures.com">hi@openhouseventures.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="brand" style="font-size:14px;">
+      <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M5 15 L16 6 L27 15" stroke="var(--gold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="8" y="15" width="16" height="11" stroke="var(--ink)" stroke-width="2.6" stroke-linejoin="round"/>
+      </svg>
+      <span>© 2026 OpenHouse Ventures</span>
+    </div>
+    <div class="foot-links">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // nav border on scroll
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+</script>
+</body>
+</html>
